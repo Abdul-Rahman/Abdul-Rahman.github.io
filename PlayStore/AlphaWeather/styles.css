@@ -1,0 +1,40 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Times New Roman", serif;
+    font-size: 12pt;
+    line-height: normal;
+}
+
+main {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 40px;
+}
+
+h1 {
+    font-size: 24pt;
+    margin: 0 0 12px;
+}
+
+h2 {
+    font-size: 18pt;
+    margin: 24px 0 10px;
+}
+
+h3 {
+    font-size: 13.5pt;
+    margin: 20px 0 10px;
+}
+
+h4 {
+    font-size: 12pt;
+    margin: 16px 0 4px;
+}
+
+p {
+    margin: 0 0 12px;
+}
